@@ -1,0 +1,50 @@
+What is the capital of France? | Paris
+Who is the father of computers? | Charles Babbage
+Which planet is known as the Red Planet? | Mars
+What is the largest ocean? | Pacific
+Who discovered gravity? | Newton
+What is the capital of India? | Delhi
+Which language is used for web apps? | JavaScript
+What is 5 + 7? | 12
+Which animal is called King of Jungle? | Lion
+What is the boiling point of water? | 100
+What is the square root of 64? | 8
+Who wrote Romeo and Juliet? | Shakespeare
+What is the national bird of India? | Peacock
+Which gas do plants absorb? | Carbon dioxide
+What is the capital of Japan? | Tokyo
+Which is the fastest animal? | Cheetah
+Who invented the light bulb? | Edison
+What is H2O? | Water
+Which country is famous for pizza? | Italy
+What is the currency of USA? | Dollar
+Which organ pumps blood? | Heart
+How many continents are there? | 7
+Which is the smallest planet? | Mercury
+Who painted Mona Lisa? | Da Vinci
+Which is the longest river? | Nile
+What is 9 x 9? | 81
+What is the capital of Germany? | Berlin
+Which festival is called festival of lights? | Diwali
+Who is the first man on moon? | Neil Armstrong
+What is the chemical symbol of gold? | Au
+Which is the tallest animal? | Giraffe
+What is the capital of Australia? | Canberra
+Which planet is closest to sun? | Mercury
+Who discovered America? | Columbus
+What is the largest mammal? | Blue whale
+Which sport uses bat and ball? | Cricket
+What is the capital of China? | Beijing
+Which is the hardest substance? | Diamond
+What is 15 - 5? | 10
+Which bird can mimic human voice? | Parrot
+Who is known as Iron Man of India? | Sardar Patel
+Which is the national flower of India? | Lotus
+What is the capital of Canada? | Ottawa
+Which gas do humans breathe? | Oxygen
+What is 100 divided by 10? | 10
+Which instrument measures temperature? | Thermometer
+Who invented telephone? | Alexander Graham Bell
+Which is the largest desert? | Sahara
+What is the capital of Russia? | Moscow
+Which is the fastest bird? | Falcon
